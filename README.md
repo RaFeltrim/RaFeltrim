@@ -37,6 +37,20 @@ const posicionamento = {
 
 ---
 
+## Certificações & Formação
+
+- **Microsoft Certified: AI Agent Builder Associate (AB-620)** — Microsoft, 2026 · válida até jun/2027
+- **Formação Carreira QA** — Alura, 64h · Cypress, Robot Framework e integração contínua
+- **Formação Engenharia de Software** — Alura, 86h
+- **LGPD** — Cadmus Soluções em TI, 2025
+- **Inglês C1** — Duolingo English Test, score 130 (2026)
+
+> **Registro completo:** [certificates](https://github.com/RaFeltrim/certificates) — 38 certificados verificáveis (Microsoft, Alura e Cadmus), com data, carga horária e link oficial de cada um.
+>
+> **Formação:** Bacharelado em Engenharia de Software (BES) — IFSP São Carlos · aluno especial no ICMC/USP.
+
+---
+
 ## Projetos por Pilar
 
 | Pilar | Projeto | Destaque |
