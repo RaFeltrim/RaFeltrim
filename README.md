@@ -119,6 +119,13 @@ Boilerplates funcionais, offline e sanitizados para demonstrar práticas de QA +
 
 ---
 
+
+## Curadoria do portfólio — auditoria dez/2026
+
+Em dezembro de 2026 fiz uma auditoria completa dos meus repositórios (148 no perfil): projetos de portfólio mantidos públicos e atualizados, experimentos antigos arquivados, material sensível ou acadêmico tornado privado e correções de CI/segurança aplicadas via PR. O que está público aqui é a vitrine curada — qualidade, testes e governança também no próprio GitHub.
+
+---
+
 ## Stats & Atividade
 
 <div align="center">
